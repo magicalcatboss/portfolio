@@ -27,6 +27,8 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <div className="fixed top-20 left-10 w-64 h-64 bg-blue-500/20 rounded-full blur-[100px] -z-10 animate-pulse pointer-events-none" />
+        <div className="fixed bottom-20 right-10 w-96 h-96 bg-purple-500/10 rounded-full blur-[120px] -z-10 pointer-events-none" />
         {children}
       </body>
     </html>

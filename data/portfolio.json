@@ -1,0 +1,148 @@
+{
+  "about": {
+    "name": "Yingxuan Wang",
+    "avatar": "/me.png",
+    "bio": "I'm a 1B Math student passionate about Machine Learning and Quant. I am currently studying Machine Learning and building AI Agents.",
+    "skills": [
+      "C/C++",
+      "Racket",
+      "Python",
+      "PyTorch",
+      "Web Scraping"
+    ],
+    "education": [
+      {
+        "school": "University of Waterloo",
+        "degree": " Pursuing Bachelor of Honours Mathematics",
+        "date": "2025 - 2030",
+        "grade": "GPA: 4.0/4.0 for 1A"
+      }
+    ],
+    "social": {
+      "github": "https://github.com/magicalcatboss",
+      "linkedin": "https://www.linkedin.com/in/yingxuan-wang-87b34529b/",
+      "email": "mailto:y4472wan@uwaterloo.ca"
+    }
+  },
+  "projects": [
+    {
+      "id": "1769137104203",
+      "date": "2026",
+      "description": [
+        "Developing an automated market monitoring system designed to democratize financial insights for novice investors by aggregating and analyzing real-time financial news."
+      ],
+      "title": "Financial Market Monitor",
+      "technologies": [
+        "Python",
+        "FinBERT",
+        "Pandas",
+        "Web Scraping"
+      ],
+      "link": "https://github.com/magicalcatboss/Market-Monitor-Dashboard.git"
+    },
+    {
+      "id": "1769055274464",
+      "date": "2026",
+      "description": [
+        "Architected a Retrieval-Augmented Generation system to provide accurate, context-aware answers for C programming queries, reducing LLM hallucinations on technical syntax.",
+        "Implemented a high-performance vector search engine using ChromaDB, indexing extensive C standard documentation for precise knowledge retrieval.",
+        "Developed a FastAPI backend service to orchestrate the retrieval and generation pipeline, handling user queries with low-latency response times.",
+        "Optimized text chunking and embedding strategies to improve the semantic relevance of retrieved code snippets and explanations."
+      ],
+      "title": "RAG-Based Intelligent C Programming Assistant",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "ChromaDB",
+        "LLM"
+      ],
+      "link": "https://github.com/magicalcatboss/RAG-based-C-language-tutor.git"
+    },
+    {
+      "id": "1",
+      "title": "Handwritten Digit Recognition Web App",
+      "description": [
+        "Developed an end-to-end web application for real-time digit recognition, integrating a PyTorch deep learning model with a Flask RESTful API backend.",
+        "Engineered an interactive frontend using Canvas and JavaScript, enabling users to draw digits and receive instant prediction feedback via asynchronous API calls.",
+        "Implemented image pre-processing pipelines on the server-side to bridge the gap between user input and model tensor requirements.",
+        "Deployed the solution using a microservices approach: hosted the backend on Render and the frontend on GitHub Pages, ensuring public accessibility."
+      ],
+      "technologies": [
+        "Python",
+        "FlaskAPI",
+        "PyTorch",
+        "JavaScript",
+        "Render"
+      ],
+      "link": "https://github.com/magicalcatboss/digit-recognizer.git",
+      "date": "2025"
+    }
+  ],
+  "experience": [
+    {
+      "id": "1769051816608",
+      "date": "Jun 2025 - Aug 2025",
+      "description": [
+        "Consolidated and cleansed complex customer datasets using Excel, mapping client business requirements to service subscriptions to ensure data integrity.",
+        "Authored a comprehensive strategic report analyzing the impact of COVID-19 and US-China trade dynamics on the domestic software sector.",
+        "Formulated data-driven sales recommendations based on macro-environmental analysis, providing actionable insights for the business development team.",
+        "Streamlined daily reporting workflows, assisting the marketing team in identifying key customer segments and service gaps."
+      ],
+      "role": "Data Analyst Intern",
+      "company": "OpenText (China)"
+    },
+    {
+      "id": "1",
+      "role": "Research Assistant",
+      "company": "Institute of Physics, Chinese Academy of Sciences",
+      "date": "Jan 2023 – Feb 2024",
+      "description": [
+        "Engineered a novel estimation algorithm for Lithium-ion battery internal resistance in Electric Vehicles using phase correlation and recursive methods.",
+        "Implemented mathematical models derived from AC circuit principles using Excel to analyze real-time monitoring data.",
+        "Co-authored a patent application for the developed methodology, listed as a key inventor on the official Acceptance File.",
+        "Improved estimation accuracy by 20%"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "id": "1769050232011",
+      "date": "Sep 2025",
+      "description": "Awarded for academic excellence.",
+      "title": "President's Scholarship of Distinction",
+      "institution": "University of Waterloo"
+    },
+    {
+      "id": "1769049818614",
+      "date": "Sep 2023",
+      "description": "Selected from a pool of over 1,000,000 candidates through rigorous theoretical and experimental rounds.\nDemonstrated advanced problem-solving skills and analytical modeling capabilities in high-pressure environments.",
+      "title": "Second Prize",
+      "institution": "40th Chinese Physics Competition (CPhO)"
+    }
+  ],
+  "activities": [
+    {
+      "id": "1769051400976",
+      "date": "Jun 2023 – Aug 2023",
+      "description": [
+        "Won the National Gold Award by engineering a remote-controlled robot for automated ball collection across 4 rounds of intense competition.",
+        "Optimized the control system's responsiveness by debugging input handling algorithms, successfully resolving multi-key recognition conflicts.",
+        "Upgraded the wireless communication module to Bluetooth, eliminating signal interference and ensuring stable real-time control.",
+        "Designed and assembled the robot's hardware architecture, integrating software logic with mechanical components for peak performance."
+      ],
+      "title": "Team Lead & Core Developer",
+      "organization": "Chinese National Youth AI Innovation Competition"
+    },
+    {
+      "id": "1",
+      "title": "Team Lead & Coordinator",
+      "organization": "Beijing Chen Jinglun High School",
+      "date": "Aug 2022",
+      "description": [
+        "Directed a volunteer team of 40+ students to execute a high-stakes academic selection program, processing 500+ candidates for the high school division.",
+        "Orchestrated event logistics and task allocation across multiple evaluation stages, ensuring a seamless workflow for faculty and participants.",
+        "Managed large-scale event operations, including the planning and execution of opening and closing ceremonies for hundreds of attendees."
+      ]
+    }
+  ]
+}
