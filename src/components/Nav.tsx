@@ -44,16 +44,16 @@ export function Nav() {
                   className={cn(
                     "mr-4 h-px transition-all motion-reduce:transition-none",
                     isActive
-                      ? "w-16 bg-slate-200"
-                      : "w-8 bg-slate-600 group-hover:w-16 group-hover:bg-slate-200 group-focus-visible:w-16 group-focus-visible:bg-slate-200",
+                      ? "w-16 bg-fg"
+                      : "w-8 bg-line group-hover:w-16 group-hover:bg-fg group-focus-visible:w-16 group-focus-visible:bg-fg",
                   )}
                 />
                 <span
                   className={cn(
                     "text-xs font-bold uppercase tracking-widest",
                     isActive
-                      ? "text-slate-200"
-                      : "text-slate-500 group-hover:text-slate-200 group-focus-visible:text-slate-200",
+                      ? "text-fg"
+                      : "text-subtle group-hover:text-fg group-focus-visible:text-fg",
                   )}
                 >
                   {item.label}

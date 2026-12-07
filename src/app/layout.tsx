@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Newsreader } from "next/font/google";
 import { Spotlight } from "@/components/Spotlight";
 import { profile } from "@/content";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+const serif = Newsreader({ subsets: ["latin"], variable: "--font-newsreader" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://portfolio-phi-six-79.vercel.app"),
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.variable} bg-slate-900 leading-relaxed text-slate-400 antialiased selection:bg-teal-300 selection:text-teal-900`}>
+      <body className={`${inter.variable} ${serif.variable} bg-bg leading-relaxed text-muted antialiased selection:bg-accent selection:text-accent-fg`}>
         <Spotlight />
         <div className="relative">{children}</div>
       </body>

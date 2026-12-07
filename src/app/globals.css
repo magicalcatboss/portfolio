@@ -1,8 +1,36 @@
 @import "tailwindcss";
 
-@theme {
+/* Color tokens. Components only use these names (bg-bg, text-fg, text-accent, ...). */
+@theme inline {
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-newsreader), ui-serif, Georgia, serif;
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-subtle: var(--subtle);
+  --color-muted: var(--muted);
+  --color-soft: var(--soft);
+  --color-fg: var(--fg);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
 }
+
+/* Warm paper palette, serif display face */
+:root {
+  color-scheme: light;
+  --bg: #f7f5f0;
+  --surface: #ece8df;
+  --line: #cfc8ba;
+  --subtle: #78716c;
+  --muted: #57534e;
+  --soft: #44403c;
+  --fg: #1c1917;
+  --accent: #c2410c;
+  --accent-fg: #ffffff;
+  --glow: rgba(194, 65, 12, 0.06);
+}
+
 
 @media (prefers-reduced-motion: reduce) {
   html {

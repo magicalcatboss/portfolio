@@ -10,7 +10,7 @@ export function Spotlight() {
     const el = ref.current;
     if (!el) return;
     const onMove = (e: PointerEvent) => {
-      el.style.background = `radial-gradient(600px at ${e.clientX}px ${e.clientY}px, rgba(29, 78, 216, 0.15), transparent 80%)`;
+      el.style.background = `radial-gradient(600px at ${e.clientX}px ${e.clientY}px, var(--glow), transparent 80%)`;
     };
     window.addEventListener("pointermove", onMove);
     return () => window.removeEventListener("pointermove", onMove);
