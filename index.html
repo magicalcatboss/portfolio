@@ -295,22 +295,7 @@
       <table id="publications" class="publications-table"><tbody>
         <tr data-tags="robotics">
           <td class="paper-media">
-            <div class="paper-sketch" aria-hidden="true">
-              <!-- A gripper holding a tool with a rigid handle and a soft, meshed head. -->
-              <svg viewBox="0 0 160 100">
-                <path d="M80 4v14M68 18h24M70 18v28l3 3M90 18v28l-3 3"/>
-                <rect x="74" y="34" width="12" height="28" rx="2"/>
-                <path class="soft" d="M74 42h12M74 50h12"/>
-                <path d="M62 64 80 62 98 64 106 77 98 88 78 89 58 88 52 76Z"/>
-                <path class="soft" d="M62 64 70 75 80 62 88 76 98 64M52 76h18l18 0 18 1M58 88l12-13 8 14 10-13 10 12"/>
-                <g class="fill">
-                  <circle cx="62" cy="64" r="1.5"/><circle cx="80" cy="62" r="1.5"/><circle cx="98" cy="64" r="1.5"/>
-                  <circle cx="52" cy="76" r="1.5"/><circle cx="70" cy="75" r="1.5"/><circle cx="88" cy="76" r="1.5"/><circle cx="106" cy="77" r="1.5"/>
-                  <circle cx="58" cy="88" r="1.5"/><circle cx="78" cy="89" r="1.5"/><circle cx="98" cy="88" r="1.5"/>
-                </g>
-                <path class="soft dash" d="M20 96h120"/>
-              </svg>
-            </div>
+            <button type="button" class="zoom-figure" aria-label="Enlarge part-aware simulation figure"><img src="images/research/part-aware.webp" alt="A keychain plush modeled as a rigid keyring with soft face and tail, planned in simulation with hybrid, mass-spring and material-point models, then hung on a rod by a robot gripper" loading="lazy"><span aria-hidden="true">⤢</span></button>
           </td>
           <td>
             <papertitle>Part-aware simulation and VLM-based planning for objects with heterogeneous parts</papertitle> <span class="venue-badge">Targeting RSS 2027</span>
@@ -382,6 +367,10 @@
           </td>
         </tr>
       </tbody></table>
+      <dialog id="figure-view" aria-label="Research figure">
+        <button type="button" aria-label="Close figure">×</button>
+        <img alt="">
+      </dialog>
       <script>
         (function() {
           // Collapse long author lines to one row with an expand toggle (from the template).
