@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Yingxuan Wang</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Yingxuan Wang">
+  <meta name="description" content="Yingxuan Wang studies Computer Science and Statistics at the University of Waterloo and researches robot learning, vision-language(-action) models, and the robustness of LLM steering vectors.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Yingxuan Wang">
+  <meta property="og:description" content="Computer Science &amp; Statistics @ University of Waterloo. Research in robot learning, VLM/VLA models, and the robustness of LLM steering vectors.">
+  <meta property="og:url" content="https://www.soberwang.com/">
+  <meta property="og:image" content="https://www.soberwang.com/images/me.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="Portrait of Yingxuan Wang">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Yingxuan Wang">
+  <meta name="twitter:description" content="Computer Science &amp; Statistics @ University of Waterloo. Research in robot learning, VLM/VLA models, and the robustness of LLM steering vectors.">
+  <meta name="twitter:image" content="https://www.soberwang.com/images/me.jpg">
+  <meta name="twitter:image:alt" content="Portrait of Yingxuan Wang">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="apple-touch-icon" href="apple-icon.png">
+  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="preload" href="assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/academic-glass.css">
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light'; } catch (_) {}
+  </script>
+  <style>
+    .publications-table tr[data-tags] > td:last-child > p:empty {display:none}
+    .venue-badge {display:inline-block;white-space:nowrap}
+    /* Copy confirmation toast */
+    .toast-message {
+      position: fixed;
+      top: var(--toast-y, 20px);
+      left: var(--toast-x, 50%);
+      transform: translate(-50%, -120%);
+      background: rgba(255, 255, 255, 0.8);
+      color: #333;
+      padding: 8px 16px;
+      border-radius: 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      z-index: 2000;
+      opacity: 0;
+      transition: all 0.3s ease;
+      pointer-events: none;
+      border: 1px solid rgba(0,0,0,0.05);
+    }
+    .toast-message.show {
+      opacity: 1;
+      transform: translate(-50%, -135%);
+    }
+  </style>
+</head>
+<body>
+  <canvas id="whale-water" aria-hidden="true"></canvas>
+  <script defer src="assets/ascii-ocean.js"></script>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="glass-header">
+    <a class="glass-monogram" href="#about" aria-label="Yingxuan Wang — home"><canvas width="96" height="96" aria-hidden="true">YW.</canvas></a>
+    <nav class="glass-nav" aria-label="Main navigation">
+      <span class="glass-nav-indicator" aria-hidden="true"></span>
+      <a href="#about" aria-current="location">About</a>
+      <a href="#education">Education</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+    </button>
+  </header>
+
+  <section id="about" class="profile" aria-labelledby="profile-name">
+    <aside>
+      <div class="portrait-frame">
+        <img src="images/me.jpg" alt="Yingxuan Wang">
+        <nav class="portrait-dock" aria-label="Contact and profiles">
+          <a aria-label="Copy email" data-hint="Copy email" href="mailto:y4472wan@uwaterloo.ca" id="email-copy" class="email-link" title="Click to copy email">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="m3 7 9 6 9-6"></path>
+            </svg></a>
+          <a aria-label="GitHub" data-hint="GitHub" target="_blank" rel="noopener noreferrer" href="https://github.com/magicalcatboss">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 .5C5.7.5.6 5.6.6 11.9c0 5 3.3 9.3 7.9 10.8.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.5 2.7 3.2 1.9.1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.5.2 2.8.1 3.1.8.9 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.8C23.4 5.6 18.3.5 12 .5Z"></path>
+            </svg></a>
+          <a aria-label="LinkedIn" data-hint="LinkedIn" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/yingxuan-wang-uw/">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"></path>
+            </svg></a>
+        </nav>
+      </div>
+      <div class="profile-meta"><a href="mailto:y4472wan@uwaterloo.ca">y4472wan@uwaterloo.ca</a>
+        <div class="intro-launch">
+          <button id="intro-play" type="button" aria-haspopup="dialog" aria-controls="intro-story">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="12" fill="currentColor"/>
+              <path fill="var(--page)" d="M9.4 7.9a.65.65 0 0 1 1-.55l6.25 4.1a.65.65 0 0 1 0 1.1l-6.25 4.1a.65.65 0 0 1-1-.55Z"/>
+            </svg>
+            <span lang="en">Meet me</span>
+            <span class="intro-line" aria-hidden="true">
+              <svg viewBox="0 0 64 22" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path vector-effect="non-scaling-stroke" d="M-64 11 h12 q2 0 3-2 t3 0 q1 2 3 2 h3 l2 3 3-12 4 16 3-7 h4 c3 0 3-3.5 6-3.5 s3 3.5 6 3.5 h12 h12 q2 0 3-2 t3 0 q1 2 3 2 h3 l2 3 3-12 4 16 3-7 h4 c3 0 3-3.5 6-3.5 s3 3.5 6 3.5 h12"/>
+              </svg>
+            </span>
+            <time datetime="PT50S">0:50</time>
+          </button>
+        </div>
+      </div>
+    </aside>
+    <div class="biography">
+      <div class="profile-names">
+        <h1 id="profile-name">Yingxuan Wang</h1>
+      </div>
+      <p>
+        I'm a Computer Science and Statistics student at the
+        <a href="https://uwaterloo.ca" target="_blank" rel="noopener noreferrer">University of Waterloo</a>
+        with a 4.0 GPA, and I spend most of my time on research at the intersection of machine learning, robotics, and language models.
+      </p>
+      <p>
+        Right now I'm working with the University of Cambridge and UBC on part-aware simulation and VLM-based planning for objects whose parts behave differently, with Shanghai Jiao Tong University on VLA post-training, and with uOttawa and Waterloo on how data poisoning breaks optimization-based LLM steering vectors.
+      </p>
+      <p>
+        On the engineering side, I'm an AI Engineer Intern at
+        <a href="https://www.opentext.com/products/opentext-aviator" target="_blank" rel="noopener noreferrer">OpenText</a>,
+        where I work on OpenText Aviator: RAG citations with deep linking, AI-powered document generation, and the logging infrastructure that keeps it all traceable.
+      </p>
+    </div>
+  </section>
+
+  <dialog id="intro-story" lang="en" aria-label="Meet Yingxuan Wang">
+    <div class="intro-sky" aria-hidden="true"><canvas id="intro-flock"></canvas></div>
+    <header>
+      <div class="intro-track" aria-hidden="true"></div>
+      <button type="button" data-action="close" autofocus><b>Skip</b> <span aria-hidden="true">×</span></button>
+    </header>
+    <div class="intro-scenes" aria-live="polite" aria-atomic="true">
+      <section class="work-scene" data-backdrop="dawn" data-seconds="8">
+        <img src="images/me.jpg" alt="" width="88" height="88">
+        <h2>Yingxuan Wang</h2>
+        <ul class="intro-work">
+          <li>
+            <h3>Undergraduate studies</h3>
+            <p>Yingxuan studies Computer Science and Statistics at the University of Waterloo, with a 4.0 GPA.</p>
+          </li>
+          <li>
+            <h3>Research interests</h3>
+            <p>Robot learning, vision-language(-action) models, and how to make large language models safer and more robust.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="work-scene" data-backdrop="atrium" data-seconds="14" hidden>
+        <h2>What I’m working on</h2>
+        <ul class="intro-work">
+          <li>
+            <h3>Part-aware simulation &amp; VLM planning</h3>
+            <p>With the University of Cambridge and UBC, she builds coupled FEM–rigid-body simulation for objects whose parts are made of different materials, and studies VLM-based planning for manipulating them.</p>
+          </li>
+          <li>
+            <h3>VLA post-training</h3>
+            <p>At Shanghai Jiao Tong University, she works on post-training for vision-language-action models.</p>
+          </li>
+          <li>
+            <h3>Robustness of steering vectors</h3>
+            <p>With uOttawa and Waterloo, she studies how data poisoning makes optimization-based steering vectors (BiPO) fail by rotating away from their intended direction.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="work-scene" data-backdrop="life" data-seconds="12" hidden>
+        <h2>Engineering</h2>
+        <ul class="intro-work">
+          <li>
+            <h3>OpenText Aviator</h3>
+            <p>As an AI Engineer Intern at OpenText, she added deep-link RAG citations, built AI-powered document generation, and refactored the logging infrastructure.</p>
+          </li>
+          <li>
+            <h3><a class="intro-project" href="https://github.com/magicalcatboss/Career-Launch-Agent" target="_blank" rel="noopener noreferrer">Career Launch Agent ↗</a></h3>
+            <p>An autonomous job-search agent built with LangGraph and Gemini that matches resumes to postings and refines its own searches.</p>
+          </li>
+          <li>
+            <h3><a class="intro-project" href="https://github.com/magicalcatboss/RAG-based-C-language-tutor" target="_blank" rel="noopener noreferrer">RAG C Tutor ↗</a></h3>
+            <p>A retrieval-augmented tutor that answers C questions strictly from the official C standard, cutting hallucinations on syntax.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="work-scene" data-backdrop="galaxies" data-seconds="8" hidden>
+        <h2>Collaboration</h2>
+        <ul class="intro-work">
+          <li>
+            <h3>What could we explore together?</h3>
+            <p>Yingxuan is open to collaborations on robot learning, VLM/VLA models, and LLM safety.</p>
+          </li>
+          <li>
+            <h3>Start from a question</h3>
+            <p>A puzzling experimental result or a half-formed idea is a great place to start a conversation.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="work-scene" data-backdrop="horizon" data-seconds="8" hidden>
+        <h2 lang="en">Keep Exploring.</h2>
+        <ul class="intro-work">
+          <li>
+            <h3>Let’s talk</h3>
+            <p>Have a paper to discuss, a research idea, or an opportunity in mind? Send a few lines by email.</p>
+          </li>
+        </ul>
+        <a class="intro-contact" href="mailto:y4472wan@uwaterloo.ca"><span>Send an email</span> <span aria-hidden="true">↗</span></a>
+      </section>
+    </div>
+    <div class="intro-bottom">
+      <div class="intro-algorithm"><span lang="en">Powered by</span> <a target="_blank" rel="noopener noreferrer"></a></div>
+      <div class="intro-controls">
+        <button type="button" data-action="prev" aria-label="Previous slide">←</button>
+        <button type="button" data-action="pause">Pause</button>
+        <button type="button" data-action="next" aria-label="Next slide">→</button>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="academic-content">
+    <section id="news" class="reading-section">
+      <div class="section-line">
+        <h2>News</h2>
+        <button type="button" id="all-news" aria-haspopup="dialog" aria-controls="news-archive">All news</button>
+      </div>
+      <ul class="updates">
+        <li class="news-entry"><time class="news-date-badge" datetime="2026-12">Dec. 2026</time><span>Joined the <span class="news-highlight">University of Cambridge &amp; UBC</span> as a research assistant on part-aware simulation and VLM-based planning, targeting <span class="news-highlight">RSS 2027</span>.</span></li>
+        <li class="news-entry"><time class="news-date-badge" datetime="2026-09">Sep. 2026</time><span>Started as an <span class="news-highlight">AI Engineer Intern at OpenText</span>, working on OpenText Aviator.</span></li>
+        <li class="news-entry"><time class="news-date-badge" datetime="2026-08">Aug. 2026</time><span>Joined <span class="news-highlight">Shanghai Jiao Tong University</span> as a research assistant on VLA post-training.</span></li>
+        <li class="news-entry"><time class="news-date-badge" datetime="2026-04">Apr. 2026</time><span>Started independent research with <span class="news-highlight">uOttawa &amp; UWaterloo</span> on the data-poisoning robustness of LLM steering vectors (BiPO).</span></li>
+        <li class="news-entry"><time class="news-date-badge" datetime="2025-09">Sep. 2025</time><span>Started my BMath in <span class="news-highlight">Computer Science &amp; Statistics</span> at the University of Waterloo.</span></li>
+      </ul>
+      <dialog id="news-archive" aria-labelledby="news-archive-title">
+        <div class="archive-panel">
+          <header>
+            <h2 id="news-archive-title">All news</h2>
+            <button type="button" aria-label="Close all news" autofocus>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+          </header>
+          <ul class="updates" tabindex="0" aria-label="News archive"></ul>
+        </div>
+      </dialog>
+      <script>
+        (() => {
+          const list = document.querySelector('#news > .updates');
+          const archive = document.getElementById('news-archive');
+          const fullList = archive.querySelector('.updates');
+          const month = item => item.querySelector('time')?.dateTime || '';
+          const entries = Array.from(list.children).sort((a, b) => month(b).localeCompare(month(a)));
+          list.replaceChildren(...entries);
+          document.getElementById('all-news').addEventListener('click', () => {
+            fullList.replaceChildren(...entries.map(item => item.cloneNode(true)));
+            archive.showModal();
+            fullList.scrollTop = 0;
+          });
+          archive.querySelector('button').addEventListener('click', () => archive.close());
+          archive.addEventListener('click', event => {
+            if (event.target === archive) archive.close();
+          });
+        })();
+      </script>
+    </section>
+
+    <section id="education" class="page-section experience-section" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <ol class="experience-list">
+        <li class="experience-item">
+          <img class="experience-logo experience-logo-img" src="images/logos/uwaterloo.jpg" alt="University of Waterloo" width="52" height="52" loading="lazy">
+          <div class="experience-details">
+            <div class="experience-header">
+              <h3><a href="https://uwaterloo.ca" target="_blank" rel="noopener noreferrer">University of Waterloo</a></h3>
+              <span class="experience-date"><time datetime="2025-09">2025.09</time> - <span class="experience-current">2030 (expected)</span></span>
+            </div>
+            <p class="experience-role">
+              <span>BMath, Computer Science &amp; Statistics</span>
+              <span class="experience-mentor">Cumulative GPA 4.0</span>
+            </p>
+            <ul class="experience-notes">
+              <li>Honours, Co-operative Program · Term Distinction every term · President's Scholarship of Distinction (2026).</li>
+              <li>Relevant coursework: Linear Algebra 1–2, Calculus 1–3, Probability, Statistics, Logic &amp; Computation, Algorithm Design &amp; Data Abstraction, Object-Oriented Software Development.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="reading-section" id="research">
+      <div class="section-line"><h2>Research</h2></div>
+      <table id="publications" class="publications-table"><tbody>
+        <tr data-tags="robotics">
+          <td class="paper-media">
+            <div class="paper-sketch" aria-hidden="true">
+              <!-- A gripper holding a tool with a rigid handle and a soft, meshed head. -->
+              <svg viewBox="0 0 160 100">
+                <path d="M80 4v14M68 18h24M70 18v28l3 3M90 18v28l-3 3"/>
+                <rect x="74" y="34" width="12" height="28" rx="2"/>
+                <path class="soft" d="M74 42h12M74 50h12"/>
+                <path d="M62 64 80 62 98 64 106 77 98 88 78 89 58 88 52 76Z"/>
+                <path class="soft" d="M62 64 70 75 80 62 88 76 98 64M52 76h18l18 0 18 1M58 88l12-13 8 14 10-13 10 12"/>
+                <g class="fill">
+                  <circle cx="62" cy="64" r="1.5"/><circle cx="80" cy="62" r="1.5"/><circle cx="98" cy="64" r="1.5"/>
+                  <circle cx="52" cy="76" r="1.5"/><circle cx="70" cy="75" r="1.5"/><circle cx="88" cy="76" r="1.5"/><circle cx="106" cy="77" r="1.5"/>
+                  <circle cx="58" cy="88" r="1.5"/><circle cx="78" cy="89" r="1.5"/><circle cx="98" cy="88" r="1.5"/>
+                </g>
+                <path class="soft dash" d="M20 96h120"/>
+              </svg>
+            </div>
+          </td>
+          <td>
+            <papertitle>Part-aware simulation and VLM-based planning for objects with heterogeneous parts</papertitle> <span class="venue-badge">Targeting RSS 2027</span>
+            <br>
+            <strong class="profile-author"><img src="images/me.jpg" width="15" height="15" alt="">Yingxuan Wang</strong>,
+            with collaborators at the University of Cambridge &amp; University of British Columbia
+            <br>
+            <p>A coupled FEM–rigid-body simulation with per-part materials on Newton/MuJoCo, plus a 22-task manipulation suite (cable, tool use, plush toy) that compares heterogeneous and homogeneous object models for VLM-based planning.</p>
+          </td>
+        </tr>
+
+        <tr data-tags="llm-safety">
+          <td class="paper-media">
+            <div class="paper-sketch" aria-hidden="true">
+              <!-- A clean steering vector, a poisoned one rotated away from it, and their decomposition. -->
+              <svg viewBox="0 0 160 100">
+                <path class="soft" d="M40 88V10M32 80h112"/>
+                <path d="M40 80 128 36"/>
+                <path d="M123.3 42.3 128 36l-7.8 0"/>
+                <path class="soft dash" d="M40 80 96 22"/>
+                <path class="soft" d="M93.6 29.4 96 22l-7.4 2.6"/>
+                <path class="soft dash" d="M96 22 107.9 46"/>
+                <path class="soft" d="M103.4 48.2 101.2 43.7 105.7 41.5"/>
+                <path d="M57.9 71.1A20 20 0 0 0 53.9 65.6"/>
+                <text class="fill" x="131" y="40">v</text>
+                <text class="fill soft-text" x="99" y="18">v′</text>
+              </svg>
+            </div>
+          </td>
+          <td>
+            <papertitle>Data-poisoning robustness of optimization-based LLM steering vectors</papertitle> <span class="venue-badge">In progress</span>
+            <br>
+            <strong class="profile-author"><img src="images/me.jpg" width="15" height="15" alt="">Yingxuan Wang</strong>,
+            with collaborators at the University of Ottawa &amp; University of Waterloo
+            <br>
+            <p>Under label-flip attacks, BiPO steering vectors on Llama-2-7b-chat fail by rotating away from the clean direction, unlike the scale-only degradation of mean-based steering (CAA). We show this with a parallel/perpendicular decomposition across 12 poison rates × 3 attack variants, and a σ-loss ablation isolates the mechanism.</p>
+          </td>
+        </tr>
+
+        <tr data-tags="robotics">
+          <td class="paper-media">
+            <div class="paper-sketch" aria-hidden="true">
+              <!-- Vision and language inputs feed a VLA model that drives an arm, with a feedback loop for post-training. -->
+              <svg viewBox="0 0 160 100">
+                <rect x="10" y="28" width="28" height="16" rx="4"/>
+                <rect x="10" y="56" width="28" height="16" rx="4"/>
+                <text class="fill" x="24" y="39.5" text-anchor="middle">V</text>
+                <text class="fill" x="24" y="67.5" text-anchor="middle">L</text>
+                <path class="soft" d="M38 36h8l6 8M38 64h8l6-8"/>
+                <rect x="52" y="38" width="40" height="24" rx="5"/>
+                <text class="fill" x="72" y="53.5" text-anchor="middle">VLA</text>
+                <path d="M92 50h16M104 46l4 4-4 4"/>
+                <path d="M116 92h30M131 92v-6"/>
+                <path d="M131 86 123 62 145 46"/>
+                <path d="M145 46l6-2M145 46l3 6"/>
+                <g class="fill"><circle cx="131" cy="86" r="2"/><circle cx="123" cy="62" r="2"/><circle cx="145" cy="46" r="2"/></g>
+                <path class="soft dash" d="M140 38C130 12 86 10 76 34"/>
+                <path class="soft" d="M72.5 29.5 76 34l3.6-4.3"/>
+              </svg>
+            </div>
+          </td>
+          <td>
+            <papertitle>Post-training for vision-language-action (VLA) models</papertitle> <span class="venue-badge">In progress</span>
+            <br>
+            <strong class="profile-author"><img src="images/me.jpg" width="15" height="15" alt="">Yingxuan Wang</strong>,
+            with collaborators at Shanghai Jiao Tong University
+            <br>
+            <p>Post-training methods that improve how vision-language-action models turn visual observations and language instructions into robot actions.</p>
+          </td>
+        </tr>
+      </tbody></table>
+      <script>
+        (function() {
+          // Collapse long author lines to one row with an expand toggle (from the template).
+          var rows = document.querySelectorAll('.publications-table tr[data-tags]');
+          rows.forEach(function(row, index) {
+            var title = row.querySelector('papertitle');
+            if (!title) return;
+            var titleContainer = title.closest('a') || title;
+            var firstBreak = titleContainer.nextElementSibling;
+            if (firstBreak && firstBreak.classList.contains('venue-badge')) firstBreak = firstBreak.nextElementSibling;
+            if (!firstBreak || firstBreak.tagName !== 'BR') return;
+            var lastBreak = firstBreak.nextElementSibling;
+            while (lastBreak && lastBreak.tagName !== 'BR') lastBreak = lastBreak.nextElementSibling;
+            if (!lastBreak) return;
+            var authorNodes = [];
+            var node = firstBreak.nextSibling;
+            while (node && node !== lastBreak) { authorNodes.push(node); node = node.nextSibling; }
+            var shell = document.createElement('div');
+            shell.className = 'publication-authors-shell';
+            var authors = document.createElement('div');
+            authors.className = 'publication-authors';
+            authors.id = 'publication-authors-' + index;
+            authorNodes.forEach(function(authorNode) { authors.appendChild(authorNode); });
+            var toggle = document.createElement('button');
+            toggle.type = 'button';
+            toggle.className = 'publication-authors-toggle';
+            toggle.textContent = '▶';
+            toggle.setAttribute('aria-controls', authors.id);
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.setAttribute('aria-label', 'Expand author list');
+            toggle.title = 'Expand author list';
+            shell.appendChild(authors);
+            shell.appendChild(toggle);
+            firstBreak.parentNode.insertBefore(shell, firstBreak);
+            firstBreak.remove();
+            lastBreak.remove();
+            toggle.addEventListener('click', function() {
+              var expanded = shell.classList.toggle('expanded');
+              toggle.textContent = expanded ? '▼' : '▶';
+              toggle.setAttribute('aria-expanded', String(expanded));
+              toggle.setAttribute('aria-label', expanded ? 'Collapse author list' : 'Expand author list');
+              toggle.title = expanded ? 'Collapse author list' : 'Expand author list';
+            });
+          });
+          function updateAuthorToggles() {
+            document.querySelectorAll('.publication-authors-shell').forEach(function(shell) {
+              var authors = shell.querySelector('.publication-authors');
+              var toggle = shell.querySelector('.publication-authors-toggle');
+              var wasExpanded = shell.classList.contains('expanded');
+              if (wasExpanded) shell.classList.remove('expanded');
+              var hasOverflow = authors.scrollHeight > authors.clientHeight + 1;
+              if (wasExpanded) shell.classList.add('expanded');
+              toggle.hidden = !hasOverflow;
+            });
+          }
+          updateAuthorToggles();
+          var resizeFrame;
+          window.addEventListener('resize', function() {
+            cancelAnimationFrame(resizeFrame);
+            resizeFrame = requestAnimationFrame(updateAuthorToggles);
+          }, { passive: true });
+        })();
+      </script>
+    </section>
+
+    <section id="experience" class="page-section experience-section" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <ol class="experience-list">
+        <li class="experience-item">
+          <img class="experience-logo experience-logo-img" src="images/logos/ubc.jpg" alt="University of British Columbia" width="52" height="52" loading="lazy">
+          <div class="experience-details">
+            <div class="experience-header">
+              <h3><a href="https://www.cam.ac.uk" target="_blank" rel="noopener noreferrer">University of Cambridge</a> &amp; <a href="https://www.ubc.ca" target="_blank" rel="noopener noreferrer">University of British Columbia</a></h3>
+              <span class="experience-date"><time datetime="2026-12">2026.12</time> - <span class="experience-current">Present</span></span>
+            </div>
+            <p class="experience-role">
+              <span>Research Assistant</span>
+              <span class="experience-mentor">Targeting RSS 2027</span>
+            </p>
+            <ul class="experience-notes">
+              <li>Part-aware simulation and VLM-based planning for objects whose parts have different physical properties.</li>
+              <li>Built a coupled FEM–rigid-body simulation with per-part materials on Newton/MuJoCo and a 22-task manipulation suite (cable, tool use, plush toy).</li>
+            </ul>
+          </div>
+        </li>
+        <li class="experience-item">
+          <img class="experience-logo experience-logo-img" src="images/logos/opentext.jpg" alt="OpenText" width="52" height="52" loading="lazy">
+          <div class="experience-details">
+            <div class="experience-header">
+              <h3><a href="https://www.opentext.com/products/opentext-aviator" target="_blank" rel="noopener noreferrer">OpenText</a></h3>
+              <span class="experience-date"><time datetime="2026-09">2026.09</time> - <span class="experience-current">Present</span></span>
+            </div>
+            <p class="experience-role">
+              <span>AI Engineer Intern</span>
+              <span class="experience-mentor">OpenText Aviator</span>
+            </p>
+            <ul class="experience-notes">
+              <li>Added deep linking to Aviator's RAG citations, so answers trace straight back to the source passage.</li>
+              <li>Built AI-powered document generation into Aviator's generative AI workflows.</li>
+              <li>Refactored the logging infrastructure for better traceability and auditability.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="experience-item">
+          <img class="experience-logo experience-logo-img" src="images/logos/sjtu.jpg" alt="Shanghai Jiao Tong University" width="52" height="52" loading="lazy">
+          <div class="experience-details">
+            <div class="experience-header">
+              <h3><a href="https://en.sjtu.edu.cn/" target="_blank" rel="noopener noreferrer">Shanghai Jiao Tong University</a></h3>
+              <span class="experience-date"><time datetime="2026-08">2026.08</time> - <span class="experience-current">Present</span></span>
+            </div>
+            <p class="experience-role">
+              <span>Research Assistant</span>
+            </p>
+            <ul class="experience-notes">
+              <li>Post-training for vision-language-action (VLA) models.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="experience-item">
+          <img class="experience-logo experience-logo-img" src="images/logos/uwaterloo.jpg" alt="University of Waterloo" width="52" height="52" loading="lazy">
+          <div class="experience-details">
+            <div class="experience-header">
+              <h3><a href="https://www.uottawa.ca/en" target="_blank" rel="noopener noreferrer">University of Ottawa</a> &amp; <a href="https://uwaterloo.ca" target="_blank" rel="noopener noreferrer">University of Waterloo</a></h3>
+              <span class="experience-date"><time datetime="2026-04">2026.04</time> - <span class="experience-current">Present</span></span>
+            </div>
+            <p class="experience-role">
+              <span>Research Assistant</span>
+              <span class="experience-mentor">Independent research</span>
+            </p>
+            <ul class="experience-notes">
+              <li>Data-poisoning robustness of optimization-based LLM steering vectors (BiPO) on Llama-2-7b-chat.</li>
+              <li>Identified a vector-rotation failure mode under label-flip attacks, distinct from the scale-only degradation of CAA, and designed a σ-loss ablation to isolate it.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="experience-item">
+          <img class="experience-logo experience-logo-img" src="images/logos/opentext.jpg" alt="OpenText" width="52" height="52" loading="lazy">
+          <div class="experience-details">
+            <div class="experience-header">
+              <h3><a href="https://www.opentext.com" target="_blank" rel="noopener noreferrer">OpenText (China)</a></h3>
+              <span class="experience-date"><time datetime="2025-06">2025.06</time> - <time datetime="2025-08">2025.08</time></span>
+            </div>
+            <p class="experience-role">
+              <span>Data Analyst Intern</span>
+            </p>
+            <ul class="experience-notes">
+              <li>Turned macro-environmental analysis into data-driven sales recommendations for the business development team.</li>
+              <li>Wrote a strategic report on how COVID-19 and US–China trade dynamics affect the domestic software sector.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="experience-item">
+          <img class="experience-logo experience-logo-img" src="images/logos/iop-cas.jpg" alt="Institute of Physics, Chinese Academy of Sciences" width="52" height="52" loading="lazy">
+          <div class="experience-details">
+            <div class="experience-header">
+              <h3><a href="https://english.iop.cas.cn/" target="_blank" rel="noopener noreferrer">Institute of Physics, Chinese Academy of Sciences</a></h3>
+              <span class="experience-date"><time datetime="2023-01">2023.01</time> - <time datetime="2024-02">2024.02</time></span>
+            </div>
+            <p class="experience-role">
+              <span>Research Assistant</span>
+              <span class="experience-mentor">Patent co-author</span>
+            </p>
+            <ul class="experience-notes">
+              <li>Developed an algorithm for estimating EV lithium-ion battery internal resistance with phase correlation and recursive methods, a 20% improvement over the traditional DC-circuit approach.</li>
+              <li>Implemented AC-circuit models and co-authored a patent application for the method (No. DND232015).</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="projects" class="reading-section">
+      <h2 id="projects-heading">Projects</h2>
+      <p class="project-motto">Things I build on the side, mostly agents and retrieval systems.</p>
+      <ul id="project-list">
+        <li><a href="https://github.com/magicalcatboss/Career-Launch-Agent" target="_blank" rel="noopener"><span>Career-Launch-Agent</span><small><img src="images/me.jpg" width="20" height="20" alt="" loading="lazy" decoding="async">magicalcatboss</small><span class="project-year">2026</span><span class="external" aria-hidden="true">↗</span></a><p class="project-summary">A stateful job-search agent (LangGraph + Gemini) that matches resumes to postings, refines its own queries, and runs as a Discord bot.</p></li>
+        <li><a href="https://github.com/magicalcatboss/RAG-based-C-language-tutor" target="_blank" rel="noopener"><span>RAG-based-C-language-tutor</span><small><img src="images/me.jpg" width="20" height="20" alt="" loading="lazy" decoding="async">magicalcatboss</small><span class="project-year">2026</span><span class="external" aria-hidden="true">↗</span></a><p class="project-summary">A retrieval-augmented tutor that answers C questions strictly from the official C standard, built with ChromaDB and FastAPI.</p></li>
+        <li><a href="https://github.com/magicalcatboss/digit-recognizer" target="_blank" rel="noopener"><span>digit-recognizer</span><small><img src="images/me.jpg" width="20" height="20" alt="" loading="lazy" decoding="async">magicalcatboss</small><span class="project-year">2025</span><span class="external" aria-hidden="true">↗</span></a><p class="project-summary">Draw a digit in the browser and a PyTorch model behind a Flask API predicts it in real time.</p></li>
+      </ul>
+      <button type="button" id="more-projects" aria-expanded="false" aria-controls="project-list" hidden>Show all projects</button>
+    </section>
+
+    <section id="awards" class="page-section" aria-labelledby="awards-title">
+      <h2 id="awards-title">Awards and Honors</h2>
+      <ul tabindex="0" aria-labelledby="awards-title">
+        <li><time datetime="2026">2026</time><span><span class="award-icon" aria-hidden="true">🎓</span>President's Scholarship of Distinction, University of Waterloo</span></li>
+        <li><time datetime="2023">2023</time><span><span class="award-icon" aria-hidden="true">🥈</span>Second Prize, 40th Chinese Physics Olympiad (CPhO)</span></li>
+        <li><time datetime="2023">2023</time><span><span class="award-icon" aria-hidden="true">🥇</span>National Gold Award (Team Lead), Chinese National Youth AI Innovation Competition</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <section class="mountain-footer" aria-label="Footer landscape">
+    <div class="mountain-stage">
+      <picture id="random-mountain-picture">
+        <source type="image/webp" srcset="images/scenery/background-960.webp 960w, images/scenery/background-1440.webp 1440w, images/scenery/background-1920.webp 1920w" sizes="100vw">
+        <img class="mountain-img" src="images/scenery/background.jpeg" alt="" loading="lazy" decoding="async" fetchpriority="low"
+             onerror="this.style.display='none'; this.closest('picture').nextElementSibling.style.display='block';">
+      </picture>
+      <div class="mountain-fallback" style="display:none;"></div>
+      <div class="mountain-content">
+        <h2>Keep Exploring</h2>
+        <p class="mountain-sub">Do what matters, even when it's hard.</p>
+        <div class="mountain-actions">
+          <a href="mailto:y4472wan@uwaterloo.ca" class="mountain-cta" id="footer-email">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <span>Get in Touch</span>
+          </a>
+        </div>
+        <p class="mountain-footnote">
+          <span>Yingxuan Wang</span>
+          <span class="mountain-updated">Last updated: December 2026.</span>
+          <span class="mountain-template">
+            Built on <a href="https://github.com/w-r-s/w-r-s.github.io">this template</a>. If you like it, feel free to steal it too.
+          </span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <button id="backToTop" onclick="scrollToTop()" title="Back to top" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <div id="toast" class="toast-message" role="status">✅ Copied</div>
+
+  <script>
+    // Copy helper: the dock's mail icon and the footer button copy the email address.
+    function copyText(text, event, message) {
+      const showToast = () => {
+        const toast = document.getElementById('toast');
+        if (event) {
+          const margin = 12;
+          const x = Math.min(Math.max(event.clientX, margin), window.innerWidth - margin);
+          const y = Math.min(Math.max(event.clientY, 48), window.innerHeight - margin);
+          toast.style.setProperty('--toast-x', x + 'px');
+          toast.style.setProperty('--toast-y', y + 'px');
+        }
+        toast.textContent = message || '✅ Copied';
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2000);
+      };
+      const fallback = () => {
+        const textArea = document.createElement('textarea');
+        textArea.value = text;
+        document.body.appendChild(textArea);
+        textArea.select();
+        try { document.execCommand('copy'); showToast(); } catch (_) {}
+        document.body.removeChild(textArea);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(showToast).catch(fallback);
+      } else {
+        fallback();
+      }
+    }
+
+    document.getElementById('footer-email').addEventListener('click', function(e) {
+      copyText('y4472wan@uwaterloo.ca', e, 'Email copied: y4472wan@uwaterloo.ca');
+    });
+
+    document.getElementById('email-copy').addEventListener('click', function(e) {
+      e.preventDefault();
+      copyText('y4472wan@uwaterloo.ca', e);
+    });
+
+    // Back to top
+    (function() {
+      var btn = document.getElementById('backToTop');
+      window.addEventListener('scroll', function() {
+        btn.classList.toggle('visible', window.scrollY > 300);
+      }, { passive: true });
+    })();
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Pick a different footer landscape on each visit, without repeats until all have been shown.
+    (function() {
+      var picture = document.getElementById('random-mountain-picture');
+      if (!picture) return;
+      var source = picture.querySelector('source');
+      var image = picture.querySelector('img');
+      var landscapes = [
+        {
+          fallback: 'images/scenery/background.jpeg',
+          webp: 'images/scenery/background-960.webp 960w, images/scenery/background-1440.webp 1440w, images/scenery/background-1920.webp 1920w'
+        },
+        { fallback: 'images/scenery/footer-fjord.webp', focus: '32%' },
+        { fallback: 'images/scenery/footer-dunes.webp', focus: '63%' },
+        { fallback: 'images/scenery/footer-coast.webp', focus: '17%' },
+        { fallback: 'images/scenery/footer-rings.webp', focus: '84%' },
+        { fallback: 'images/scenery/footer-forest.webp', focus: '30%' },
+        { fallback: 'images/scenery/footer-volcano.webp', focus: '86%' },
+        { fallback: 'images/scenery/footer-bamboo.webp', focus: '18%' },
+        { fallback: 'images/scenery/footer-whale.webp', focus: '22%' }
+      ];
+      const key = 'footer-landscapes-seen-v2';
+      let seen = [];
+      try {
+        const saved = JSON.parse(localStorage.getItem(key));
+        if (Array.isArray(saved)) seen = saved;
+      } catch (_) {}
+      let choices = landscapes.filter(item => !seen.includes(item.fallback));
+      if (!choices.length) {
+        const last = seen[seen.length - 1];
+        choices = landscapes.filter(item => item.fallback !== last || landscapes.length === 1);
+        seen = [];
+      }
+      const selected = choices[Math.floor(Math.random() * choices.length)];
+      seen.push(selected.fallback);
+      try { localStorage.setItem(key, JSON.stringify(seen)); } catch (_) {}
+      image.style.objectPosition = (selected.focus || '50%') + ' center';
+      image.src = selected.fallback;
+      if (selected.webp) {
+        source.type = 'image/webp';
+        source.srcset = selected.webp;
+        source.sizes = '100vw';
+      } else {
+        source.removeAttribute('type');
+        source.removeAttribute('srcset');
+        source.removeAttribute('sizes');
+      }
+    })();
+
+    // Rotate the footer motto between visits.
+    (() => {
+      const motto = document.querySelector('.mountain-sub');
+      const quotes = [
+        motto.textContent,
+        'Build things that hold up in the real world.',
+        'Stay curious. Then check the math.'
+      ];
+      const key = 'footer-quote-last-v2';
+      let previous;
+      try { previous = localStorage.getItem(key); } catch (_) {}
+      const choices = quotes.filter(quote => quote !== previous);
+      motto.textContent = choices[Math.floor(Math.random() * choices.length)];
+      try { localStorage.setItem(key, motto.textContent); } catch (_) {}
+    })();
+  </script>
+  <script src="assets/academic-glass.js"></script>
+</body>
+</html>
